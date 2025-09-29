@@ -1,0 +1,12 @@
+# Database Configuration
+
+This file is reserved for future database configuration settings.
+
+You can specify connection strings, credentials, and other database-related parameters here when implementing persistent storage for the ATM application.
+
+Example (to be updated):
+DB_TYPE=MySQL
+DB_HOST=localhost
+DB_PORT=3306
+DB_USER=root
+DB_PASS=yourpassword
